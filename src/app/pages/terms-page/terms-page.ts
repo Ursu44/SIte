@@ -14,7 +14,7 @@ interface LegalSection {
   styleUrl: './terms-page.css'
 })
 export class TermsPage {
-  lastUpdated = '10 noiembrie 2026';
+  lastUpdated = '24 noiembrie 2026';
 
   sections: LegalSection[] = [
     {
@@ -22,7 +22,7 @@ export class TermsPage {
       title: 'Despre asociație și acest site',
       paragraphs: [
         'Acest site este administrat de Casa de Ajutor Reciproc CFR Suceava (C.A.R. CFR Suceava), asociație a salariaților și pensionarilor din domeniul feroviar, cu personalitate juridică din anul 1997.',
-        'Date de identificare: sediul în [adresa sediului], cod de identificare fiscală [CUI], număr de înregistrare [număr de înregistrare], telefon [telefon], e-mail [e-mail].'
+        'Date de identificare: sediul în Strada Nicolae Iorga 7 (în incinta Gării Burdujeni), cod de identificare fiscală 9820764, număr de înregistrare 2707, telefon 0741 065 003, e-mail carcfrsv@yahoo.com.'
       ]
     },
     {
@@ -126,7 +126,7 @@ export class TermsPage {
       id: 'contact',
       title: 'Contact',
       paragraphs: [
-        'Pentru întrebări despre acești termeni ne poți contacta la [e-mail], la telefon [telefon] sau la sediul din [adresa sediului].'
+        'Pentru întrebări despre acești termeni ne poți contacta la carcfrsv@yahoo.com, la telefon 0741 065 003 sau la sediul din Strada Nicolae Iorga 7 (în incinta Gării Burdujeni).'
       ]
     }
   ];

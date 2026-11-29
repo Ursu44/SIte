@@ -118,7 +118,7 @@ export class ServicesPage {
     },
     {
       question: 'De câți giranți am nevoie?',
-      answer: 'În funcție de suma solicitată, poate fi necesar unul, doi sau trei giranți. Numărul exact și condițiile le afli la sediul nostru.'
+      answer: 'În funcție de suma solicitată, poate fi necesar unul, doi sau mai mulți giranți. Numărul exact și condițiile le afli la sediul nostru.'
     },
     {
       question: 'Ce este Fondul Social?',

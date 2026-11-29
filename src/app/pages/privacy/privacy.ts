@@ -14,7 +14,7 @@ interface LegalSection {
   styleUrl: './privacy.css'
 })
 export class PrivacyPage {
-  lastUpdated = '10 noiembrie 2026';
+  lastUpdated = '24 noiembrie 2026';
 
   sections: LegalSection[] = [
     {
@@ -22,7 +22,6 @@ export class PrivacyPage {
       title: 'Cine este operatorul datelor',
       paragraphs: [
         'Operatorul datelor personale este Casa de Ajutor Reciproc CFR Suceava (C.A.R. CFR Suceava), cu sediul în [adresa sediului], cod de identificare fiscală [CUI], e-mail [e-mail], telefon [telefon].',
-        '[Dacă asociația a desemnat un responsabil cu protecția datelor, se trece aici adresa lui de contact.]'
       ]
     },
     {
@@ -61,7 +60,6 @@ export class PrivacyPage {
       title: 'Cui transmitem datele',
       paragraphs: [
         'Nu vindem datele tale. Le pot primi doar furnizorii care ne ajută să rulăm site-ul, de exemplu serviciile de găzduire și de bază de date (Cloudflare), care acționează în numele nostru, și autoritățile, atunci când legea o cere.',
-        '[De completat cu orice alt furnizor folosit de asociație (e-mail, contabilitate, portalul pentru membri).]'
       ]
     },
     {
